@@ -1,0 +1,15 @@
+id = "objective-j"
+name = "Objective-J"
+version = "0.2.0"
+schema_version = 1
+authors = ["cappuccino"]
+description = "Objective-J / Cappuccino support for Zed"
+repository = "https://github.com/cappuccino/cappuccino"
+
+# The grammar is tree-sitter-objj, vendored with its generated parser under
+# Tools/tree-sitter-objj. Zed clones `repository` at `rev` and compiles the
+# grammar found at `path`.
+[grammars.objj]
+repository = "file:///Volumes/GAMMA/DEVELOPPEMENT/cacaodev/cappuccino"
+rev = "0de3cece558132877d635fe8dea888aa011f198f"
+path = "Tools/tree-sitter-objj"
