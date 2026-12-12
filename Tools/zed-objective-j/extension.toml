@@ -10,6 +10,6 @@ repository = "https://github.com/cappuccino/cappuccino"
 # Tools/tree-sitter-objj. Zed clones `repository` at `rev` and compiles the
 # grammar found at `path`.
 [grammars.objj]
-repository = "file:///Volumes/GAMMA/DEVELOPPEMENT/cacaodev/cappuccino"
-rev = "0de3cece558132877d635fe8dea888aa011f198f"
+repository = "https://github.com/brestac/tree-sitter-objj"
+rev = "a7fdc8a9b672650c42108b4847422b8d96bb7591"
 path = "Tools/tree-sitter-objj"
