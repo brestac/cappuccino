@@ -11,5 +11,5 @@ repository = "https://github.com/cappuccino/cappuccino"
 # grammar found at `path`.
 [grammars.objj]
 repository = "https://github.com/brestac/tree-sitter-objj"
-rev = "a7fdc8a9b672650c42108b4847422b8d96bb7591"
+rev = "1bc9df8adce9d4bf47aa3836e8b40cd9b7193b30"
 path = "Tools/tree-sitter-objj"
